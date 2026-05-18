@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #141414;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: #1a1a2e;
+  padding: 20px 40px;
+  border-bottom: 2px solid #e50914;
+}
+
+header h1 {
+  color: #e50914;
+  font-size: 1.8rem;
+}
+
+main {
+  flex: 1;
+  padding: 40px;
+}
+
+/* Cards */
+#cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background-color: #1f1f1f;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s;
+  text-decoration: none;
+  color: #fff;
+  display: block;
+}
+
+.card:hover {
+  transform: scale(1.04);
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-info {
+  padding: 12px;
+}
+
+.card-info h2 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.card-info p {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.card-info .genero {
+  display: inline-block;
+  margin-top: 8px;
+  background-color: #e50914;
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* Detalhes */
+.btn-voltar {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: #e50914;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.btn-voltar:hover {
+  text-decoration: underline;
+}
+
+#detalhes-container {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+#detalhes-container img {
+  width: 280px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.detalhes-info {
+  flex: 1;
+  min-width: 260px;
+}
+
+.detalhes-info h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.detalhes-info .genero {
+  display: inline-block;
+  background-color: #e50914;
+  color: #fff;
+  font-size: 0.8rem;
+  padding: 3px 10px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.detalhes-info .meta {
+  font-size: 0.9rem;
+  color: #aaa;
+  margin-bottom: 8px;
+}
+
+.detalhes-info .sinopse {
+  margin-top: 16px;
+  line-height: 1.7;
+  color: #ddd;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  background-color: #1a1a2e;
+  color: #aaa;
+  font-size: 0.85rem;
+}
